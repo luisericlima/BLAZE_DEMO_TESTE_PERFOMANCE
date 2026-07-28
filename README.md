@@ -1,4 +1,4 @@
-# 🚀 Teste Técnico de Performance - BlazeDemo
+# 🚀 Teste de Performance - BlazeDemo
 
 Projeto de teste de performance para o fluxo:
 
